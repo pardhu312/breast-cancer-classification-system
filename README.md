@@ -1,4 +1,4 @@
-# Reliable Classification System
+# Breast Cancer Classification System
 
 A production-oriented machine learning classification system built with Python and Scikit-learn, focusing on reliable predictions, data validation, probability calibration, threshold optimization, and software testing.
 
